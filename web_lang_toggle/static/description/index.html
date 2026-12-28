@@ -1,0 +1,43 @@
+<section class="oe_container">
+    <div class="oe_row oe_spaced">
+        <h2 class="oe_slogan">Backend Language Toggle</h2>
+        <h3 class="oe_slogan">Switch your own interface language from the backend systray in one click.</h3>
+        <div class="oe_demo oe_screenshot"><img src="banner.png" alt="Backend Language Toggle"/></div>
+    </div>
+</section>
+
+<section class="oe_container">
+    <div class="oe_row oe_spaced">
+        <div class="oe_span12">
+            <p>Odoo 17 has no language switcher in the backend: a user has to open My Preferences, change Language and save. This module adds a globe icon with the current language code (for example EN, AR) to the systray. Clicking it lists the active languages; choosing one writes the language on the current user and reloads the page.</p><p>This is a small module: one OWL component, one template and a few lines of SCSS. There is no Python business logic.</p>
+            <h3>Features</h3>
+            <ul>
+                <li>Systray dropdown with every active language (res.lang), sorted by name, the current one checked.</li>
+                <li>Changes only the language of the logged-in user (res.users.lang), which any internal user may write on their own record.</li>
+                <li>Reloads the web client so menus, views and data are shown in the new language.</li>
+                <li>No configuration, no new models, no access rights.</li>
+            </ul>
+        </div>
+    </div>
+</section>
+
+<section class="oe_container">
+        <div class="oe_row oe_spaced">
+            <h3 class="oe_slogan">Systray with the language code</h3>
+            <div class="oe_demo oe_screenshot"><img src="screenshot_1.png" alt="Systray with the language code"/></div>
+        </div>
+        <div class="oe_row oe_spaced">
+            <h3 class="oe_slogan">Language dropdown</h3>
+            <div class="oe_demo oe_screenshot"><img src="screenshot_2.png" alt="Language dropdown"/></div>
+        </div>
+</section>
+
+<section class="oe_container">
+    <div class="oe_row oe_spaced">
+        <div class="oe_span12">
+            <p>Odoo 17.0 Community. Depends on: web (Odoo Community). License: LGPL-3.</p>
+            <p>Author: Mohamed Ali Abohsan.
+               Source and documentation: <a href="https://github.com/DevMohamedAli/odoo17-web-lang-toggle">github.com/DevMohamedAli/odoo17-web-lang-toggle</a></p>
+        </div>
+    </div>
+</section>

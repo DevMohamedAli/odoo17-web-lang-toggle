@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+
+    <t t-name="web_lang_toggle.LangToggle">
+        <Dropdown class="'o_web_lang_toggle'" position="'bottom-end'">
+            <t t-set-slot="toggler">
+                <i class="fa fa-globe me-1"/>
+                <span class="o_web_lang_code" t-esc="currentCode"/>
+            </t>
+            <DropdownItem
+                t-foreach="state.langs"
+                t-as="lang"
+                t-key="lang.code"
+                title="lang.name"
+                onSelected="() => this.selectLang(lang.code)">
+                <i
+                    class="fa fa-fw me-1"
+                    t-att-class="lang.code === state.current ? 'fa-check' : 'fa-circle-o opacity-25'"
+                />
+                <span t-esc="lang.name"/>
+            </DropdownItem>
+        </Dropdown>
+    </t>
+
+</templates>
